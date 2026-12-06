@@ -1,5 +1,26 @@
 {
   "schema": 1,
   "app": null,
-  "models": []
+  "models": [
+    {
+      "version": "1.0.0",
+      "notes": "RVC-V2 / 32 kHz / HiFi-GAN. FP32 generator and discriminator weights for fine-tuning.",
+      "id": "rvc-v2-32k",
+      "name": "KLM49 HFG 32k",
+      "architecture_id": "rvc_v2",
+      "sample_rate": 32000,
+      "g": {
+        "name": "G_KLM_HFG_32k.pth",
+        "tag": "ptm-rvc-v2-32k-v1.0.0",
+        "size": 147697119,
+        "sha256": "f22f80970797ea627a1d2636f5d3a0f4fa9758d4a1498fe7504bbf80ccc18ea9"
+      },
+      "d": {
+        "name": "D_KLM_HFG_32k.pth",
+        "tag": "ptm-rvc-v2-32k-v1.0.0",
+        "size": 285694069,
+        "sha256": "e7a94f3cb1c9fbfe41e1a59d7c7fe06d3f0fbe903317e430df2e33c3ffdafb90"
+      }
+    }
+  ]
 }
