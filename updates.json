@@ -1,6 +1,16 @@
 {
   "schema": 1,
-  "app": null,
+  "app": {
+    "version": "1.0.0",
+    "notes": "KLM Trainer 1.0 for Windows x64. New installs use Hugging Face. Existing installations receive version-specific patches only.",
+    "asset": {
+      "name": "KLM_Trainer_v_1_0.exe",
+      "tag": "v1.0.0",
+      "size": 3708726345,
+      "sha256": "ccf22500562155b851842a5f4490dc0e882f735a43e42afaef1549a0a521b258",
+      "hf_revision": "015318f336f0cddb64d1f4886e1aad4d8b5ae110"
+    }
+  },
   "models": [
     {
       "version": "1.0.0",
