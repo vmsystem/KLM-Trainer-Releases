@@ -1,21 +1,27 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.2.0",
-    "notes": "RVC-V2 / RVC-KLM 전용. KLM_Vela 내장(비상업용), 청크 품질 검사, 뮤직커버 모델별 피치와 구간 추론 개선. KLM-X는 이 공개판에서 사용할 수 없습니다. 작업 저장 및 앱 종료 후 patch.exe에서 기존 설치 폴더를 선택하세요. 사용 중이면 Windows 재시작 후 앱을 열기 전에 적용하세요.",
+    "version": "1.2.1",
+    "notes": "KLM Trainer 1.2.1 · AURA 0.3 + KLM_Vela(비상업용) 내장. RVC-KLM 신규 학습은 AURA 고정, 데시벨 노멀라이저 꺼짐. RVC-V2는 RMVPE 유지. 기존 작업 저장 후 앱을 닫고 패치를 실행하세요. 공개판에서는 KLM-X를 지원하지 않습니다.",
     "asset": {
       "name": "KLM_Trainer_v_1_2.exe",
-      "tag": "v1.2.0",
-      "size": 3709266781,
-      "sha256": "fe83a101cdadd4dc161b40bcf93404497579eaa3cc449b5ae1ffb9d6af006fd1",
-      "hf_revision": "a87860f7a84d29cc5fb993674d16e32e1c275071"
+      "tag": "v1.2.1",
+      "size": 3709372243,
+      "sha256": "70f7cc618efd5e6e3153ea860985e1452b9aafa89d68859a6be0213c9111f9c5",
+      "hf_revision": "08c103302d5cec15e68a555a907e7a3452bcc45b"
     },
     "patches": {
       "1.0.0": {
-        "name": "patch-1.0.0-to-1.2.0.exe",
-        "tag": "v1.2.0",
-        "size": 1414160,
-        "sha256": "e8cb56c482c7a3b314f987e1a0d7222e091fedd013ba3f20e657057817aae422"
+        "name": "patch-1.0.0-to-1.2.1.exe",
+        "tag": "v1.2.1",
+        "size": 1557008,
+        "sha256": "7a0f8a9c822705bdc8ac875d1a6a261285461d6aef34c4c3b98ba76c813d913a"
+      },
+      "1.2.0": {
+        "name": "patch-1.2.0-to-1.2.1.exe",
+        "tag": "v1.2.1",
+        "size": 1097232,
+        "sha256": "042594ba3e670b999399caa302ac7841db459bba951dceecf8e2338a0155df81"
       }
     }
   },
