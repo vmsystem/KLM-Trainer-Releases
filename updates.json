@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.2.1",
-    "notes": "KLM Trainer 1.2.1 · AURA 0.3 + KLM_Vela(비상업용) 내장. RVC-KLM 신규 학습은 AURA 고정, 데시벨 노멀라이저 꺼짐. RVC-V2는 RMVPE 유지. 기존 작업 저장 후 앱을 닫고 패치를 실행하세요. 공개판에서는 KLM-X를 지원하지 않습니다.",
+    "version": "1.22.0",
+    "notes": "KLM Trainer 1.22 · AURA 고음 하강 시 순간적인 피치 급락을 줄였습니다. 1.2.1 전용 패치입니다. 작업을 저장하고 앱을 닫은 뒤 실행하세요. 1.0.0과 1.2.0은 GitHub의 1.2.1 패치를 먼저 적용하세요.",
     "asset": {
       "name": "KLM_Trainer_v_1_2.exe",
       "tag": "v1.2.1",
@@ -11,17 +11,11 @@
       "hf_revision": "08c103302d5cec15e68a555a907e7a3452bcc45b"
     },
     "patches": {
-      "1.0.0": {
-        "name": "patch-1.0.0-to-1.2.1.exe",
-        "tag": "v1.2.1",
-        "size": 1557008,
-        "sha256": "7a0f8a9c822705bdc8ac875d1a6a261285461d6aef34c4c3b98ba76c813d913a"
-      },
-      "1.2.0": {
-        "name": "patch-1.2.0-to-1.2.1.exe",
-        "tag": "v1.2.1",
-        "size": 1097232,
-        "sha256": "042594ba3e670b999399caa302ac7841db459bba951dceecf8e2338a0155df81"
+      "1.2.1": {
+        "name": "patch-1.2.1-to-1.22.0.exe",
+        "tag": "v1.22.0",
+        "size": 770064,
+        "sha256": "8ca4b3433c4889cd308800ced1cd688f73f5beff1eff85d5e8989aadbc292805"
       }
     }
   },
