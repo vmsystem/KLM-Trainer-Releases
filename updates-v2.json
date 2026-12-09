@@ -1,63 +1,69 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.50.0",
-    "notes": "KLM Trainer 1.5 (업데이트 버전 1.50.0) · LEXA 0.6, KLM VELA, AURA를 포함합니다. 새 SEREN 32 kHz 사전학습 모델 KLM_SEREN_32khz도 공개됐습니다. 작업을 저장하고 앱을 닫은 뒤 현재 버전용 패치를 실행하세요. 업데이트 후 새 사전학습 모델 알림에서 별도로 내려받으면 Training의 SEREN에 자동 등록됩니다.",
+    "version": "1.51.0",
+    "notes": "",
     "asset": {
-      "name": "KLM_Trainer_v_1_5.exe",
-      "size": 3993001314,
-      "sha256": "271768a39e8156ab2214a600fc84818109a023bc5b6f16ea29d404051a24d00a",
+      "name": "KLM_Trainer_v_1_51.exe",
+      "size": 3993003180,
+      "sha256": "57a184dcfaf799829ba6afed13f5ec4557ad9184f270ff4e8dd42d95a5b2c231",
       "parts": [
         {
-          "tag": "v1.5.0",
-          "name": "KLM_Trainer_v_1_5.exe.part001",
+          "tag": "v1.51.0",
+          "name": "KLM_Trainer_v_1_51.exe.part001",
           "size": 1073741824,
-          "sha256": "536163122cac12013d12b89f96a2cc31d2ba4cd8c9b75d401a61a17ef00bd42e"
+          "sha256": "5c13d320a8ea65eb46307e186aa144a1729c54addbeb84adae07310dfde2ca5c"
         },
         {
-          "tag": "v1.5.0",
-          "name": "KLM_Trainer_v_1_5.exe.part002",
+          "tag": "v1.51.0",
+          "name": "KLM_Trainer_v_1_51.exe.part002",
           "size": 1073741824,
-          "sha256": "8eba60565a076cadb919aff92de597bdabe6638cf375a91aa4ac59437344474f"
+          "sha256": "f7e2e408660e4f733b294c7477551953205e88c1cc0dd9aa73a7036c0f2beb93"
         },
         {
-          "tag": "v1.5.0",
-          "name": "KLM_Trainer_v_1_5.exe.part003",
+          "tag": "v1.51.0",
+          "name": "KLM_Trainer_v_1_51.exe.part003",
           "size": 1073741824,
-          "sha256": "bedd4f4273e751953a384210483723215523e107ffbb02b6fce6f659d4874a7f"
+          "sha256": "6793f9b2a161226e239e11bda1c1c92135d98aacbbac35862718e4267210543d"
         },
         {
-          "tag": "v1.5.0",
-          "name": "KLM_Trainer_v_1_5.exe.part004",
-          "size": 771775842,
-          "sha256": "9fbfec551bd38eb9af46a161a5aa320b5cba8696f1acb127e1a48a66700ef342"
+          "tag": "v1.51.0",
+          "name": "KLM_Trainer_v_1_51.exe.part004",
+          "size": 771777708,
+          "sha256": "eb1525ab7cc04a787da973b79228eeca918b715316132617f302771794cfb97f"
         }
       ]
     },
     "patches": {
       "1.0.0": {
-        "tag": "v1.5.0",
-        "name": "patch-1.0.0-to-1.50.0.exe",
-        "size": 739704336,
-        "sha256": "1d60c7870a27a9c83541747a296e3db836c096538dbb10b45e8c1779ac15f94f"
+        "tag": "v1.51.0",
+        "name": "patch-1.0.0-to-1.51.0.exe",
+        "size": 739706384,
+        "sha256": "f880fdaa8ad7752e1812a5092331dda41a88f1deecbba7f35103aceb70bf7d05"
       },
       "1.2.0": {
-        "tag": "v1.5.0",
-        "name": "patch-1.2.0-to-1.50.0.exe",
-        "size": 739522576,
-        "sha256": "b81f3e339a635040bee73228ea0fe9d04a78a9fb4be6c8db72353b3c44a3b080"
+        "tag": "v1.51.0",
+        "name": "patch-1.2.0-to-1.51.0.exe",
+        "size": 739524112,
+        "sha256": "5371cba81dd34344ac81bcb2a823e4d230a5146f415f108ad9c9fe7810b986a2"
       },
       "1.2.1": {
-        "tag": "v1.5.0",
-        "name": "patch-1.2.1-to-1.50.0.exe",
-        "size": 739409424,
-        "sha256": "6ec826f0751da446dfe58a16bbb5bc238ab00ea9d5d0eddcb591a4542eb84b18"
+        "tag": "v1.51.0",
+        "name": "patch-1.2.1-to-1.51.0.exe",
+        "size": 739411472,
+        "sha256": "1ee974b1466144c20ea54a05c0ab35620129a48f511f0b14b0a189a53486f739"
       },
       "1.22.0": {
-        "tag": "v1.5.0",
-        "name": "patch-1.22.0-to-1.50.0.exe",
-        "size": 739409424,
-        "sha256": "83c898e99cab2097985eb3ce63a7f4b5740ef1c091c15167e6e1a12edbcfde30"
+        "tag": "v1.51.0",
+        "name": "patch-1.22.0-to-1.51.0.exe",
+        "size": 739411472,
+        "sha256": "637d0ec7c8c37c2f3e48b99ab3036bef4cc9e1a040a8b90cc1cd68b3a5cb79ff"
+      },
+      "1.50.0": {
+        "tag": "v1.51.0",
+        "name": "patch-1.50.0-to-1.51.0.exe",
+        "size": 874000,
+        "sha256": "05db0d470ddf12349ab789717f202901042677d755b0148154dfa7dc066a8425"
       }
     }
   },
@@ -80,26 +86,6 @@
         "tag": "ptm-rvc-v2-32k-v1.0.0",
         "size": 285694069,
         "sha256": "e7a94f3cb1c9fbfe41e1a59d7c7fe06d3f0fbe903317e430df2e33c3ffdafb90"
-      }
-    },
-    {
-      "id": "klm-seren-32k",
-      "name": "KLM_SEREN_32khz",
-      "architecture_id": "rvc_klmx",
-      "sample_rate": 32000,
-      "version": "1.0.0",
-      "notes": "SEREN 32 kHz 사전학습 G/D · LEXA 0.6 · AURA · VELA · 441,976스텝. 다운로드 후 일반 Training에서 SEREN을 선택하세요.",
-      "g": {
-        "name": "G.pth",
-        "size": 147875929,
-        "sha256": "2b32d03a7016596beb99a072e5a3a3f5fd0be8611e192aae09c2d1c64015e429",
-        "tag": "model-klm-seren-32khz-441976"
-      },
-      "d": {
-        "name": "D.pth",
-        "size": 285694389,
-        "sha256": "722681ee9e75039006176e698ea194753328404fbdc68a6576c82c54c093ee2c",
-        "tag": "model-klm-seren-32khz-441976"
       }
     }
   ]
