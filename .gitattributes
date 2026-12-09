@@ -1,0 +1,1 @@
+"/Pretrained model/KLM_SEREN_32khz/*.pth" filter=lfs diff=lfs merge=lfs -text

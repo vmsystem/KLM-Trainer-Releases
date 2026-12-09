@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "name": "KLM_SEREN_32khz",
+  "id": "KLM_SEREN_32khz",
+  "source_model": "KLM_SEREN_32khz",
+  "source": "paired",
+  "architecture_id": "rvc_klmx",
+  "sample_rate": 32000,
+  "vocoder": "HiFi-GAN",
+  "embedder_model": "lexa06",
+  "klmx_profile": "baseline",
+  "checkpoints": {
+    "G": {
+      "epoch": 67,
+      "step": 441976,
+      "step_in_epoch": 370,
+      "completed_epochs": 66
+    },
+    "D": {
+      "epoch": 67,
+      "step": 441976,
+      "step_in_epoch": 370,
+      "completed_epochs": 66
+    }
+  },
+  "files": {
+    "G": {
+      "name": "G.pth",
+      "size": 147875929,
+      "sha256": "2b32d03a7016596beb99a072e5a3a3f5fd0be8611e192aae09c2d1c64015e429",
+      "tensor_count": 563
+    },
+    "D": {
+      "name": "D.pth",
+      "size": 285694389,
+      "sha256": "722681ee9e75039006176e698ea194753328404fbdc68a6576c82c54c093ee2c",
+      "tensor_count": 165
+    }
+  }
+}
