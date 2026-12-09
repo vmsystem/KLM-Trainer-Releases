@@ -1,69 +1,75 @@
 {
   "schema": 3,
   "app": {
-    "version": "1.55.0",
-    "notes": "SEREN 전용 사전학습 모델 SEREN_KLM10_32khz를 지원합니다.",
+    "version": "1.56.0",
+    "notes": "SEREN 파인튜닝에 검증된 KLM_HF_32khz 사전학습 모델을 사용합니다.",
     "asset": {
-      "name": "KLM_Trainer_v_1_55_0.exe",
-      "tag": "v1.55.0",
-      "size": 3993027248,
-      "sha256": "aae62cb60e84ebf1412deebde8cdfdd41664fd75c8335df20f290e954290e36f",
-      "hf_revision": "e441d1f468d3733872d5ff2541ae91d0ae316350"
+      "name": "KLM_Trainer_v_1_56_0.exe",
+      "tag": "v1.56.0",
+      "size": 3993027192,
+      "sha256": "f66f10597178813642ecdbbac34ead4d420d530b2040f5214772c1d95625f701",
+      "hf_revision": "7fb0dc092cd15de3a70137b891dd64b6ae572b1f"
     },
     "patches": {
       "1.0.0": {
-        "name": "patch-1.0.0-to-1.55.0.exe",
-        "tag": "v1.55.0",
+        "name": "patch-1.0.0-to-1.56.0.exe",
+        "tag": "v1.56.0",
         "size": 739747856,
-        "sha256": "515beb646a0a46eed1831cc29bcb612c4b5db9253516cc6aee077f655ab62c29"
+        "sha256": "cc7182ba7ac4b505c3715640400d596698cb9315915b19545b9fc850786d4247"
       },
       "1.2.0": {
-        "name": "patch-1.2.0-to-1.55.0.exe",
-        "tag": "v1.55.0",
-        "size": 739666960,
-        "sha256": "6a511438074c02ebd4844091853638a7eff40b1d229220f0fb79b844ef550995"
+        "name": "patch-1.2.0-to-1.56.0.exe",
+        "tag": "v1.56.0",
+        "size": 739666448,
+        "sha256": "396864764ead1fc558091cf0a453ec7521e0c4d7b495798dcb500a1ecd6ab745"
       },
       "1.2.1": {
-        "name": "patch-1.2.1-to-1.55.0.exe",
-        "tag": "v1.55.0",
+        "name": "patch-1.2.1-to-1.56.0.exe",
+        "tag": "v1.56.0",
         "size": 739554832,
-        "sha256": "b1364d96c8de8fe5ea2efdb75da700bc86fde7e0e787481bfba04cb92584c3d9"
+        "sha256": "97c78b6e0824514d4201daf5b62d94d2811966cb8cc4a4332c16286ebd77cc76"
       },
       "1.22.0": {
-        "name": "patch-1.22.0-to-1.55.0.exe",
-        "tag": "v1.55.0",
+        "name": "patch-1.22.0-to-1.56.0.exe",
+        "tag": "v1.56.0",
         "size": 739554832,
-        "sha256": "6aaebf6b5c4e23258af3e771120da41ca1a37e7846a27bac2b9013f0e583a7d0"
+        "sha256": "8a426dd84aa44714532c1a1785240255ff0e550a2dd851813f366623e5efdf5c"
       },
       "1.50.0": {
-        "name": "patch-1.50.0-to-1.55.0.exe",
-        "tag": "v1.55.0",
-        "size": 1067536,
-        "sha256": "1c971a37557de934e05db9354102e6f6b5af0cd28949ee63506c61f65e703965"
+        "name": "patch-1.50.0-to-1.56.0.exe",
+        "tag": "v1.56.0",
+        "size": 1067024,
+        "sha256": "e3ca34c086e64ea6bf11d28f33a49bdf3d91bff9cf32e73a7480fd0c9168ef8a"
       },
       "1.51.0": {
-        "name": "patch-1.51.0-to-1.55.0.exe",
-        "tag": "v1.55.0",
-        "size": 1038864,
-        "sha256": "1ec89e81358cc2cdf4c4e5e1eba82af20b507f4bcd5632a7032684d4f1073800"
+        "name": "patch-1.51.0-to-1.56.0.exe",
+        "tag": "v1.56.0",
+        "size": 1038352,
+        "sha256": "83a7e9b6b78f4b8e128fda902be3e9428782f8e653ab73b50d731030d1ff9e41"
       },
       "1.51.1": {
-        "name": "patch-1.51.1-to-1.55.0.exe",
-        "tag": "v1.55.0",
+        "name": "patch-1.51.1-to-1.56.0.exe",
+        "tag": "v1.56.0",
         "size": 875536,
-        "sha256": "8fe4841359c7b4c058c9e4985bae9e5b0725d2c0c1a88d3db389c71059d15e58"
+        "sha256": "fc05b62780c4b2122b4b655c8b9c3da2f2920e56b45b001cfddb2051a0d479d0"
       },
       "1.52.0": {
-        "name": "patch-1.52.0-to-1.55.0.exe",
-        "tag": "v1.55.0",
+        "name": "patch-1.52.0-to-1.56.0.exe",
+        "tag": "v1.56.0",
         "size": 864784,
-        "sha256": "f50c3977bbab45ab2326094cc6a2a8023ec92e56369c2cdc34299e098d4b56b5"
+        "sha256": "cf7f64eab8a388b2e7f90f0991ca98addb0397f84164d4c956d3908650b748cd"
       },
       "1.54.0": {
-        "name": "patch-1.54.0-to-1.55.0.exe",
-        "tag": "v1.55.0",
+        "name": "patch-1.54.0-to-1.56.0.exe",
+        "tag": "v1.56.0",
         "size": 859152,
-        "sha256": "09ada3fee1113da977964e6a5a88df488a90a095dcc36ac2484db20865cd3855"
+        "sha256": "4cfefae849727e5420d48e87a6103560c5bf99dcae413119e0e6f4834a91995d"
+      },
+      "1.55.0": {
+        "name": "patch-1.55.0-to-1.56.0.exe",
+        "tag": "v1.56.0",
+        "size": 851472,
+        "sha256": "0518ce6bed17e6722c07f650ecf93c8ad86840cf66246ce7d181e575f341af53"
       }
     }
   },
