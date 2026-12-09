@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "app": {
+    "version": "1.50.0",
+    "notes": "KLM Trainer 1.5 (업데이트 버전 1.50.0) · LEXA 0.6, KLM VELA, AURA를 포함합니다. 새 SEREN 32 kHz 사전학습 모델 KLM_SEREN_32khz도 공개됐습니다. 작업을 저장하고 앱을 닫은 뒤 현재 버전용 패치를 실행하세요. 업데이트 후 새 사전학습 모델 알림에서 별도로 내려받으면 Training의 SEREN에 자동 등록됩니다.",
+    "asset": {
+      "name": "KLM_Trainer_v_1_5.exe",
+      "size": 3993001314,
+      "sha256": "271768a39e8156ab2214a600fc84818109a023bc5b6f16ea29d404051a24d00a",
+      "parts": [
+        {
+          "tag": "v1.5.0",
+          "name": "KLM_Trainer_v_1_5.exe.part001",
+          "size": 1073741824,
+          "sha256": "536163122cac12013d12b89f96a2cc31d2ba4cd8c9b75d401a61a17ef00bd42e"
+        },
+        {
+          "tag": "v1.5.0",
+          "name": "KLM_Trainer_v_1_5.exe.part002",
+          "size": 1073741824,
+          "sha256": "8eba60565a076cadb919aff92de597bdabe6638cf375a91aa4ac59437344474f"
+        },
+        {
+          "tag": "v1.5.0",
+          "name": "KLM_Trainer_v_1_5.exe.part003",
+          "size": 1073741824,
+          "sha256": "bedd4f4273e751953a384210483723215523e107ffbb02b6fce6f659d4874a7f"
+        },
+        {
+          "tag": "v1.5.0",
+          "name": "KLM_Trainer_v_1_5.exe.part004",
+          "size": 771775842,
+          "sha256": "9fbfec551bd38eb9af46a161a5aa320b5cba8696f1acb127e1a48a66700ef342"
+        }
+      ]
+    },
+    "patches": {
+      "1.0.0": {
+        "tag": "v1.5.0",
+        "name": "patch-1.0.0-to-1.50.0.exe",
+        "size": 739704336,
+        "sha256": "1d60c7870a27a9c83541747a296e3db836c096538dbb10b45e8c1779ac15f94f"
+      },
+      "1.2.0": {
+        "tag": "v1.5.0",
+        "name": "patch-1.2.0-to-1.50.0.exe",
+        "size": 739522576,
+        "sha256": "b81f3e339a635040bee73228ea0fe9d04a78a9fb4be6c8db72353b3c44a3b080"
+      },
+      "1.2.1": {
+        "tag": "v1.5.0",
+        "name": "patch-1.2.1-to-1.50.0.exe",
+        "size": 739409424,
+        "sha256": "6ec826f0751da446dfe58a16bbb5bc238ab00ea9d5d0eddcb591a4542eb84b18"
+      },
+      "1.22.0": {
+        "tag": "v1.5.0",
+        "name": "patch-1.22.0-to-1.50.0.exe",
+        "size": 739409424,
+        "sha256": "83c898e99cab2097985eb3ce63a7f4b5740ef1c091c15167e6e1a12edbcfde30"
+      }
+    }
+  },
+  "models": [
+    {
+      "version": "1.0.0",
+      "notes": "RVC-V2 / 32 kHz / HiFi-GAN. FP32 generator and discriminator weights for fine-tuning.",
+      "id": "rvc-v2-32k",
+      "name": "KLM49 HFG 32k",
+      "architecture_id": "rvc_v2",
+      "sample_rate": 32000,
+      "g": {
+        "name": "G_KLM_HFG_32k.pth",
+        "tag": "ptm-rvc-v2-32k-v1.0.0",
+        "size": 147697119,
+        "sha256": "f22f80970797ea627a1d2636f5d3a0f4fa9758d4a1498fe7504bbf80ccc18ea9"
+      },
+      "d": {
+        "name": "D_KLM_HFG_32k.pth",
+        "tag": "ptm-rvc-v2-32k-v1.0.0",
+        "size": 285694069,
+        "sha256": "e7a94f3cb1c9fbfe41e1a59d7c7fe06d3f0fbe903317e430df2e33c3ffdafb90"
+      }
+    },
+    {
+      "id": "klm-seren-32k",
+      "name": "KLM_SEREN_32khz",
+      "architecture_id": "rvc_klmx",
+      "sample_rate": 32000,
+      "version": "1.0.0",
+      "notes": "SEREN 32 kHz 사전학습 G/D · LEXA 0.6 · AURA · VELA · 441,976스텝. 다운로드 후 일반 Training에서 SEREN을 선택하세요.",
+      "g": {
+        "name": "G.pth",
+        "size": 147875929,
+        "sha256": "2b32d03a7016596beb99a072e5a3a3f5fd0be8611e192aae09c2d1c64015e429",
+        "tag": "model-klm-seren-32khz-441976"
+      },
+      "d": {
+        "name": "D.pth",
+        "size": 285694389,
+        "sha256": "722681ee9e75039006176e698ea194753328404fbdc68a6576c82c54c093ee2c",
+        "tag": "model-klm-seren-32khz-441976"
+      }
+    }
+  ]
+}
