@@ -87,26 +87,6 @@
         "size": 285694069,
         "sha256": "e7a94f3cb1c9fbfe41e1a59d7c7fe06d3f0fbe903317e430df2e33c3ffdafb90"
       }
-    },
-    {
-      "version": "1.0.0",
-      "notes": "SEREN 32 kHz, epoch 6 / step 28062.",
-      "id": "seren-klm10-32k",
-      "name": "SEREN_KLM10_32khz",
-      "architecture_id": "rvc_klmx",
-      "sample_rate": 32000,
-      "g": {
-        "name": "G_SEREN_KLM10_32k.pth",
-        "tag": "ptm-seren-klm10-32k-v1.0.0",
-        "size": 147617049,
-        "sha256": "18a8482cf2f65cad6d60b0e199e4f89c8403bc631e8cff68ec5f52e7e524b778"
-      },
-      "d": {
-        "name": "D_SEREN_KLM10_32k.pth",
-        "tag": "ptm-seren-klm10-32k-v1.0.0",
-        "size": 285694581,
-        "sha256": "82bb8200854a4805236b2e83bc1826f4b8cecd955ac5f7a4dadb3882dc897f7a"
-      }
     }
   ]
 }
