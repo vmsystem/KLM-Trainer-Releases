@@ -1,69 +1,57 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.51.0",
-    "notes": "",
+    "version": "1.52.0",
+    "notes": "마지막 KLM Trainer 창을 닫으면 엔진도 함께 종료됩니다. 학습 중에는 먼저 확인창이 표시되며 취소하면 학습을 계속합니다.",
     "asset": {
-      "name": "KLM_Trainer_v_1_51.exe",
-      "size": 3993003180,
-      "sha256": "57a184dcfaf799829ba6afed13f5ec4557ad9184f270ff4e8dd42d95a5b2c231",
-      "parts": [
-        {
-          "tag": "v1.51.0",
-          "name": "KLM_Trainer_v_1_51.exe.part001",
-          "size": 1073741824,
-          "sha256": "5c13d320a8ea65eb46307e186aa144a1729c54addbeb84adae07310dfde2ca5c"
-        },
-        {
-          "tag": "v1.51.0",
-          "name": "KLM_Trainer_v_1_51.exe.part002",
-          "size": 1073741824,
-          "sha256": "f7e2e408660e4f733b294c7477551953205e88c1cc0dd9aa73a7036c0f2beb93"
-        },
-        {
-          "tag": "v1.51.0",
-          "name": "KLM_Trainer_v_1_51.exe.part003",
-          "size": 1073741824,
-          "sha256": "6793f9b2a161226e239e11bda1c1c92135d98aacbbac35862718e4267210543d"
-        },
-        {
-          "tag": "v1.51.0",
-          "name": "KLM_Trainer_v_1_51.exe.part004",
-          "size": 771777708,
-          "sha256": "eb1525ab7cc04a787da973b79228eeca918b715316132617f302771794cfb97f"
-        }
-      ]
+      "name": "KLM_Trainer_v_1_52_0.exe",
+      "tag": "v1.52.0",
+      "size": 3993019275,
+      "sha256": "246e3f31b8295d77f8377881aaac2cef4553ddcef987db85301ea33e77d223d7",
+      "hf_revision": "0a82d36f06fbecefbf5171b62f3e109fd857b0db"
     },
     "patches": {
       "1.0.0": {
-        "tag": "v1.51.0",
-        "name": "patch-1.0.0-to-1.51.0.exe",
-        "size": 739706384,
-        "sha256": "f880fdaa8ad7752e1812a5092331dda41a88f1deecbba7f35103aceb70bf7d05"
+        "name": "patch-1.0.0-to-1.52.0.exe",
+        "tag": "v1.52.0",
+        "size": 739739664,
+        "sha256": "59bbbf496f6c42046a25df579d9d11c0d7165ca41d5916d4dde9ccdae9bb07fe"
       },
       "1.2.0": {
-        "tag": "v1.51.0",
-        "name": "patch-1.2.0-to-1.51.0.exe",
-        "size": 739524112,
-        "sha256": "5371cba81dd34344ac81bcb2a823e4d230a5146f415f108ad9c9fe7810b986a2"
+        "name": "patch-1.2.0-to-1.52.0.exe",
+        "tag": "v1.52.0",
+        "size": 739658768,
+        "sha256": "779674cd79763dfd75786ad5f1458761d9387d6b5eb622779053e5fbd8a48a57"
       },
       "1.2.1": {
-        "tag": "v1.51.0",
-        "name": "patch-1.2.1-to-1.51.0.exe",
-        "size": 739411472,
-        "sha256": "1ee974b1466144c20ea54a05c0ab35620129a48f511f0b14b0a189a53486f739"
+        "name": "patch-1.2.1-to-1.52.0.exe",
+        "tag": "v1.52.0",
+        "size": 739546640,
+        "sha256": "b264805bd1efa9dbd477d7c75ce2c1d32c3387b47cafd9d35b50c0858c1396a6"
       },
       "1.22.0": {
-        "tag": "v1.51.0",
-        "name": "patch-1.22.0-to-1.51.0.exe",
-        "size": 739411472,
-        "sha256": "637d0ec7c8c37c2f3e48b99ab3036bef4cc9e1a040a8b90cc1cd68b3a5cb79ff"
+        "name": "patch-1.22.0-to-1.52.0.exe",
+        "tag": "v1.52.0",
+        "size": 739546640,
+        "sha256": "d3c4ea6e4eba2b05203266095e2e73a0d9213551ff615332c2462a10b844a86e"
       },
       "1.50.0": {
-        "tag": "v1.51.0",
-        "name": "patch-1.50.0-to-1.51.0.exe",
-        "size": 874000,
-        "sha256": "05db0d470ddf12349ab789717f202901042677d755b0148154dfa7dc066a8425"
+        "name": "patch-1.50.0-to-1.52.0.exe",
+        "tag": "v1.52.0",
+        "size": 1055248,
+        "sha256": "90afd819b60b3d1a5375645821594b20964578538addac2a3efe04cad9fee3a4"
+      },
+      "1.51.0": {
+        "name": "patch-1.51.0-to-1.52.0.exe",
+        "tag": "v1.52.0",
+        "size": 1008656,
+        "sha256": "97a5422c5a4a69d19beff288bdab7486d5f69de556b0e0c235ae472008de2ff1"
+      },
+      "1.51.1": {
+        "name": "patch-1.51.1-to-1.52.0.exe",
+        "tag": "v1.52.0",
+        "size": 768528,
+        "sha256": "0ed5bd068e3f87aa887c1468c69eed136639802598ee228b7c8514dc8c888b0b"
       }
     }
   },
