@@ -1,0 +1,112 @@
+{
+  "schema": 3,
+  "app": {
+    "version": "1.55.0",
+    "notes": "SEREN 전용 사전학습 모델 SEREN_KLM10_32khz를 지원합니다.",
+    "asset": {
+      "name": "KLM_Trainer_v_1_55_0.exe",
+      "tag": "v1.55.0",
+      "size": 3993027248,
+      "sha256": "aae62cb60e84ebf1412deebde8cdfdd41664fd75c8335df20f290e954290e36f",
+      "hf_revision": "e441d1f468d3733872d5ff2541ae91d0ae316350"
+    },
+    "patches": {
+      "1.0.0": {
+        "name": "patch-1.0.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 739747856,
+        "sha256": "515beb646a0a46eed1831cc29bcb612c4b5db9253516cc6aee077f655ab62c29"
+      },
+      "1.2.0": {
+        "name": "patch-1.2.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 739666960,
+        "sha256": "6a511438074c02ebd4844091853638a7eff40b1d229220f0fb79b844ef550995"
+      },
+      "1.2.1": {
+        "name": "patch-1.2.1-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 739554832,
+        "sha256": "b1364d96c8de8fe5ea2efdb75da700bc86fde7e0e787481bfba04cb92584c3d9"
+      },
+      "1.22.0": {
+        "name": "patch-1.22.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 739554832,
+        "sha256": "6aaebf6b5c4e23258af3e771120da41ca1a37e7846a27bac2b9013f0e583a7d0"
+      },
+      "1.50.0": {
+        "name": "patch-1.50.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 1067536,
+        "sha256": "1c971a37557de934e05db9354102e6f6b5af0cd28949ee63506c61f65e703965"
+      },
+      "1.51.0": {
+        "name": "patch-1.51.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 1038864,
+        "sha256": "1ec89e81358cc2cdf4c4e5e1eba82af20b507f4bcd5632a7032684d4f1073800"
+      },
+      "1.51.1": {
+        "name": "patch-1.51.1-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 875536,
+        "sha256": "8fe4841359c7b4c058c9e4985bae9e5b0725d2c0c1a88d3db389c71059d15e58"
+      },
+      "1.52.0": {
+        "name": "patch-1.52.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 864784,
+        "sha256": "f50c3977bbab45ab2326094cc6a2a8023ec92e56369c2cdc34299e098d4b56b5"
+      },
+      "1.54.0": {
+        "name": "patch-1.54.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 859152,
+        "sha256": "09ada3fee1113da977964e6a5a88df488a90a095dcc36ac2484db20865cd3855"
+      }
+    }
+  },
+  "models": [
+    {
+      "version": "1.0.0",
+      "notes": "RVC-V2 / 32 kHz / HiFi-GAN. FP32 generator and discriminator weights for fine-tuning.",
+      "id": "rvc-v2-32k",
+      "name": "KLM49 HFG 32k",
+      "architecture_id": "rvc_v2",
+      "sample_rate": 32000,
+      "g": {
+        "name": "G_KLM_HFG_32k.pth",
+        "tag": "ptm-rvc-v2-32k-v1.0.0",
+        "size": 147697119,
+        "sha256": "f22f80970797ea627a1d2636f5d3a0f4fa9758d4a1498fe7504bbf80ccc18ea9"
+      },
+      "d": {
+        "name": "D_KLM_HFG_32k.pth",
+        "tag": "ptm-rvc-v2-32k-v1.0.0",
+        "size": 285694069,
+        "sha256": "e7a94f3cb1c9fbfe41e1a59d7c7fe06d3f0fbe903317e430df2e33c3ffdafb90"
+      }
+    },
+    {
+      "version": "1.0.0",
+      "notes": "SEREN 32 kHz, epoch 6 / step 28062.",
+      "id": "seren-klm10-32k",
+      "name": "SEREN_KLM10_32khz",
+      "architecture_id": "rvc_klmx",
+      "sample_rate": 32000,
+      "g": {
+        "name": "G_SEREN_KLM10_32k.pth",
+        "tag": "ptm-seren-klm10-32k-v1.0.0",
+        "size": 147617049,
+        "sha256": "18a8482cf2f65cad6d60b0e199e4f89c8403bc631e8cff68ec5f52e7e524b778"
+      },
+      "d": {
+        "name": "D_SEREN_KLM10_32k.pth",
+        "tag": "ptm-seren-klm10-32k-v1.0.0",
+        "size": 285694581,
+        "sha256": "82bb8200854a4805236b2e83bc1826f4b8cecd955ac5f7a4dadb3882dc897f7a"
+      }
+    }
+  ]
+}

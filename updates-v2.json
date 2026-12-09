@@ -1,63 +1,69 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.54.0",
-    "notes": "AURA의 고음 시작부 피치 검출을 보강했습니다.",
+    "version": "1.55.0",
+    "notes": "SEREN 전용 사전학습 모델 SEREN_KLM10_32khz를 지원합니다.",
     "asset": {
-      "name": "KLM_Trainer_v_1_54_0.exe",
-      "tag": "v1.54.0",
-      "size": 3993020707,
-      "sha256": "29619f9a5caf64dc6ff3dfddebc564857fdcf3b7a1d6334497cfa1cd15bc269a",
-      "hf_revision": "c7a7344acfbfe5e67b53ed8621b08d4ac718a61c"
+      "name": "KLM_Trainer_v_1_55_0.exe",
+      "tag": "v1.55.0",
+      "size": 3993027248,
+      "sha256": "aae62cb60e84ebf1412deebde8cdfdd41664fd75c8335df20f290e954290e36f",
+      "hf_revision": "e441d1f468d3733872d5ff2541ae91d0ae316350"
     },
     "patches": {
       "1.0.0": {
-        "name": "patch-1.0.0-to-1.54.0.exe",
-        "tag": "v1.54.0",
-        "size": 739741200,
-        "sha256": "498267db3c5ea376bb68fd77c054b451904a31dc842c8a57b22ea946409121a0"
+        "name": "patch-1.0.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 739747856,
+        "sha256": "515beb646a0a46eed1831cc29bcb612c4b5db9253516cc6aee077f655ab62c29"
       },
       "1.2.0": {
-        "name": "patch-1.2.0-to-1.54.0.exe",
-        "tag": "v1.54.0",
-        "size": 739660304,
-        "sha256": "8b1efcc08849081dfc97200d4dc941ec7f840792091d815d42f223e9a0cea228"
+        "name": "patch-1.2.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 739666960,
+        "sha256": "6a511438074c02ebd4844091853638a7eff40b1d229220f0fb79b844ef550995"
       },
       "1.2.1": {
-        "name": "patch-1.2.1-to-1.54.0.exe",
-        "tag": "v1.54.0",
-        "size": 739548176,
-        "sha256": "7293fb69b07340a81d766d098a77310c5b409a502458d2709f498d7976547a25"
+        "name": "patch-1.2.1-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 739554832,
+        "sha256": "b1364d96c8de8fe5ea2efdb75da700bc86fde7e0e787481bfba04cb92584c3d9"
       },
       "1.22.0": {
-        "name": "patch-1.22.0-to-1.54.0.exe",
-        "tag": "v1.54.0",
-        "size": 739548176,
-        "sha256": "b42de016f6247dfb6918fc7571e8b87054d68044ba2f8466e3461f3ce18df9f0"
+        "name": "patch-1.22.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 739554832,
+        "sha256": "6aaebf6b5c4e23258af3e771120da41ca1a37e7846a27bac2b9013f0e583a7d0"
       },
       "1.50.0": {
-        "name": "patch-1.50.0-to-1.54.0.exe",
-        "tag": "v1.54.0",
-        "size": 1060880,
-        "sha256": "cc061908e0010bde76f096308d4e1ed0855c0d6366fadd05ef42e32e25c550d7"
+        "name": "patch-1.50.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 1067536,
+        "sha256": "1c971a37557de934e05db9354102e6f6b5af0cd28949ee63506c61f65e703965"
       },
       "1.51.0": {
-        "name": "patch-1.51.0-to-1.54.0.exe",
-        "tag": "v1.54.0",
-        "size": 1014288,
-        "sha256": "0bd9126684108bddb7374bc029f80978c047dd2ead7be3769e86da6c76db035c"
+        "name": "patch-1.51.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 1038864,
+        "sha256": "1ec89e81358cc2cdf4c4e5e1eba82af20b507f4bcd5632a7032684d4f1073800"
       },
       "1.51.1": {
-        "name": "patch-1.51.1-to-1.54.0.exe",
-        "tag": "v1.54.0",
-        "size": 774160,
-        "sha256": "fbb4f572d8c5fd06ef1f71358de84225dc5695e3ea97eaef90bd0fa138cfceca"
+        "name": "patch-1.51.1-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 875536,
+        "sha256": "8fe4841359c7b4c058c9e4985bae9e5b0725d2c0c1a88d3db389c71059d15e58"
       },
       "1.52.0": {
-        "name": "patch-1.52.0-to-1.54.0.exe",
-        "tag": "v1.54.0",
-        "size": 763408,
-        "sha256": "610a4df43fa4157dd8bc328af11847d177e5d1e2c2f96be6c87e66a1013fda7d"
+        "name": "patch-1.52.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 864784,
+        "sha256": "f50c3977bbab45ab2326094cc6a2a8023ec92e56369c2cdc34299e098d4b56b5"
+      },
+      "1.54.0": {
+        "name": "patch-1.54.0-to-1.55.0.exe",
+        "tag": "v1.55.0",
+        "size": 859152,
+        "sha256": "09ada3fee1113da977964e6a5a88df488a90a095dcc36ac2484db20865cd3855"
       }
     }
   },
