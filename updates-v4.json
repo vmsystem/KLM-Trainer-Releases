@@ -1,0 +1,144 @@
+{
+  "schema": 4,
+  "app": {
+    "version": "1.60.0",
+    "notes": "KLM Trainer 1.6 · KLM-AURA Direct · LEXA-FX8E · 업데이트 후 SEREN 32·40 kHz 사전학습 모델을 자동으로 받습니다.",
+    "asset": {
+      "name": "KLM_Trainer_v_1_60_0.exe",
+      "tag": "v1.60.0",
+      "size": 4147357937,
+      "sha256": "03671329a0e8d6874856c7b0c3044960799a7bfca6ae7dc006be71584e5317e2",
+      "hf_revision": "a51756530b5a89378c1ea8600385dee41076d5de"
+    },
+    "patches": {
+      "1.0.0": {
+        "name": "patch-1.0.0-to-1.60.0.exe",
+        "size": 894078992,
+        "sha256": "eba0941efb864d3eba5ae02f658a3aa45e0d30ee04a6f59060745c663d3c2454",
+        "tag": "v1.60.0"
+      },
+      "1.2.0": {
+        "name": "patch-1.2.0-to-1.60.0.exe",
+        "size": 894004240,
+        "sha256": "6fc03bdb7e4fe0f8d96732896f5fa0d94a7e7e9a5244f5904562b24914a3eefc",
+        "tag": "v1.60.0"
+      },
+      "1.2.1": {
+        "name": "patch-1.2.1-to-1.60.0.exe",
+        "size": 893897232,
+        "sha256": "4a7399ed5e764e794ae08b686df5cc53dbd3b3f95f91914120d276ead89a99a1",
+        "tag": "v1.60.0"
+      },
+      "1.22.0": {
+        "name": "patch-1.22.0-to-1.60.0.exe",
+        "size": 893897232,
+        "sha256": "807b72d254afd39c40e7f8a8851086413536424ee21717a0987120165276feca",
+        "tag": "v1.60.0"
+      },
+      "1.50.0": {
+        "name": "patch-1.50.0-to-1.60.0.exe",
+        "size": 353477648,
+        "sha256": "ab9bb7073b68d25800717f5fb7f342b20217aefb747ab7c04e1133bbc43b82a8",
+        "tag": "v1.60.0"
+      },
+      "1.51.0": {
+        "name": "patch-1.51.0-to-1.60.0.exe",
+        "size": 353477648,
+        "sha256": "bddeaf10978da8c6bce50776677d20115d8fdc89043427daf806534152cb1465",
+        "tag": "v1.60.0"
+      },
+      "1.51.1": {
+        "name": "patch-1.51.1-to-1.60.0.exe",
+        "size": 353421328,
+        "sha256": "80f1d4c8f7ee6f476f480da5f7782fae87b5b2002209ef27150ea4e842661674",
+        "tag": "v1.60.0"
+      },
+      "1.52.0": {
+        "name": "patch-1.52.0-to-1.60.0.exe",
+        "size": 353410064,
+        "sha256": "fe64157a628b3150768f2eb26300c6711f31fd2d21750d1b233f23ee01f1e3ff",
+        "tag": "v1.60.0"
+      },
+      "1.54.0": {
+        "name": "patch-1.54.0-to-1.60.0.exe",
+        "size": 353404944,
+        "sha256": "49fc7003d07b248a9f8ef9b848a39ec6d639032c0c715856db27d696899e9195",
+        "tag": "v1.60.0"
+      },
+      "1.55.0": {
+        "name": "patch-1.55.0-to-1.60.0.exe",
+        "size": 353404944,
+        "sha256": "18d77b9a685216776d6628394dbd85051cda0d4bf233c6cfd3dbc6d0751a35ea",
+        "tag": "v1.60.0"
+      },
+      "1.56.0": {
+        "name": "patch-1.56.0-to-1.60.0.exe",
+        "size": 353394192,
+        "sha256": "4168b2bfd2695689f71d798cd99aa9d00e71ef40afcd78b8321340fe7487b15c",
+        "tag": "v1.60.0"
+      }
+    }
+  },
+  "models": [
+    {
+      "version": "1.0.0",
+      "notes": "RVC-V2 / 32 kHz / HiFi-GAN. FP32 generator and discriminator weights for fine-tuning.",
+      "id": "rvc-v2-32k",
+      "name": "KLM49 HFG 32k",
+      "architecture_id": "rvc_v2",
+      "sample_rate": 32000,
+      "g": {
+        "name": "G_KLM_HFG_32k.pth",
+        "tag": "ptm-rvc-v2-32k-v1.0.0",
+        "size": 147697119,
+        "sha256": "f22f80970797ea627a1d2636f5d3a0f4fa9758d4a1498fe7504bbf80ccc18ea9"
+      },
+      "d": {
+        "name": "D_KLM_HFG_32k.pth",
+        "tag": "ptm-rvc-v2-32k-v1.0.0",
+        "size": 285694069,
+        "sha256": "e7a94f3cb1c9fbfe41e1a59d7c7fe06d3f0fbe903317e430df2e33c3ffdafb90"
+      }
+    },
+    {
+      "id": "seren-32k-e95",
+      "name": "KLM-SEREN-32khz",
+      "version": "1.60.0",
+      "architecture_id": "rvc_klmx",
+      "sample_rate": 32000,
+      "notes": "SEREN only · KLM-AURA Direct · LEXA-FX8E",
+      "g": {
+        "tag": "ptm-seren-v1.6",
+        "name": "G_SEREN_32k.pth",
+        "size": 147609881,
+        "sha256": "149e722105282a39fdd9c50cc9cf9fc63cc1345df8f97e07d4385943e3a5ccf5"
+      },
+      "d": {
+        "tag": "ptm-seren-v1.6",
+        "name": "D_SEREN_32k.pth",
+        "size": 285694645,
+        "sha256": "3c11300bf77416404829a7bb40f4bc3338c793683a0ffdba18a47ab85ecfa83f"
+      }
+    },
+    {
+      "id": "seren-40k-e75",
+      "name": "KLM_SEREN_40khz",
+      "version": "1.60.0",
+      "architecture_id": "rvc_klmx",
+      "sample_rate": 40000,
+      "notes": "SEREN only · KLM-AURA Direct · LEXA-FX8E",
+      "g": {
+        "tag": "ptm-seren-v1.6",
+        "name": "G_SEREN_40k.pth",
+        "size": 145922329,
+        "sha256": "9f1186460925fbb6a15740a61c10da6e64484bda7054f8720315dd27149d46f5"
+      },
+      "d": {
+        "tag": "ptm-seren-v1.6",
+        "name": "D_SEREN_40k.pth",
+        "size": 285694645,
+        "sha256": "036abe86e7e17d109062cc1475d481101a222144beb302d390b72c86867ebc59"
+      }
+    }
+  ]
+}
