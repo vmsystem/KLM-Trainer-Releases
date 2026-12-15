@@ -1,99 +1,105 @@
 {
   "schema": 1,
   "app": {
-    "version": "1.63.0",
-    "notes": "KLM Trainer 1.63 · Music Cover · 화음 자동 믹스와 분리, 구간 음정 보정, 피치 튜너 Bridge와 타임라인 자동 스크롤",
+    "version": "1.63.1",
+    "notes": "KLM Trainer 1.63.1 · 스페이스바로 현재 위치에서 일시정지하고 이어서 재생합니다. · Space pauses and resumes playback in the mixer and inference tracks.",
     "asset": {
-      "name": "KLM_Trainer_v_1_63_0.exe",
-      "tag": "v1.63.0",
-      "size": 4147467298,
-      "sha256": "0a17302b6bb568e15d0e9625f1cd1412ff978c2ef7afc80d7d59a9ebdfc5e8a4",
-      "hf_revision": "fda9ea1d8c82b608aa4bbd024533c6ca077e51bc"
+      "name": "KLM_Trainer_v_1_63_1.exe",
+      "tag": "v1.63.1",
+      "size": 4147467214,
+      "sha256": "08a72820fa027fdef6aecb1a168747400ed7574861f3966ff6c48206f4399b8a",
+      "hf_revision": "a8c084609556aa4f302d3bdcf81ef8950f2c8ce7"
     },
     "patches": {
       "1.0.0": {
-        "tag": "v1.63.0",
-        "name": "patch-1.0.0-to-1.63.0.exe",
+        "tag": "v1.63.1",
+        "name": "patch-1.0.0-to-1.63.1.exe",
         "size": 894311952,
-        "sha256": "d27a95f9321cd6a68d1e394c34dada6f45dc52d34b8e6c03e72dc95e55e78b34"
+        "sha256": "1ad5e56ebf8f2163880a77f74ea5a0e650d62a8e294983a0c04ec610904d3135"
       },
       "1.2.0": {
-        "tag": "v1.63.0",
-        "name": "patch-1.2.0-to-1.63.0.exe",
+        "tag": "v1.63.1",
+        "name": "patch-1.2.0-to-1.63.1.exe",
         "size": 894238224,
-        "sha256": "991d352a44f7cc3a9b559d1668a237e06fc61307f426aa114bb7b08b1b1cf6ad"
+        "sha256": "79b8f619b45fd63ed70b41865fd2d0687bc0a6870539eede522b3243bb6bb4ed"
       },
       "1.2.1": {
-        "tag": "v1.63.0",
-        "name": "patch-1.2.1-to-1.63.0.exe",
+        "tag": "v1.63.1",
+        "name": "patch-1.2.1-to-1.63.1.exe",
         "size": 894141968,
-        "sha256": "ecfebe602c509cf44b32ff27025b01a278812941a9412fa33d00954ff4b78769"
+        "sha256": "47a397e5dc8a72414791c0da2f9b52fde783a5ccb361cfc972b835f881579419"
       },
       "1.22.0": {
-        "tag": "v1.63.0",
-        "name": "patch-1.22.0-to-1.63.0.exe",
+        "tag": "v1.63.1",
+        "name": "patch-1.22.0-to-1.63.1.exe",
         "size": 894141968,
-        "sha256": "bb4deb772845f495db7f0f530badf643f364762bd410f2b80c5b21fa04e75b1c"
+        "sha256": "ea44005feb22c8c917d3853f0ea7b45842768634147efe098a89cd4fe7294033"
       },
       "1.50.0": {
-        "tag": "v1.63.0",
-        "name": "patch-1.50.0-to-1.63.0.exe",
+        "tag": "v1.63.1",
+        "name": "patch-1.50.0-to-1.63.1.exe",
         "size": 353744400,
-        "sha256": "0fff0f195377ce95f50eb9cdcc73e1691315aa775db2bea4fc3dcf0e70d2fad3"
+        "sha256": "68de28217eac731eda90dd73ded6249520d02924595fd7e3a8153acb9fa21dc1"
       },
       "1.51.0": {
-        "tag": "v1.63.0",
-        "name": "patch-1.51.0-to-1.63.0.exe",
+        "tag": "v1.63.1",
+        "name": "patch-1.51.0-to-1.63.1.exe",
         "size": 353744400,
-        "sha256": "9edfb4a00a47da79603fe03fb3bf9a13091530b395bc47651df43b3effebab44"
+        "sha256": "d75f79dca910d453c02c66f40e78392e37f8fcdd260b6e66f5b893f77a2ab8c3"
       },
       "1.51.1": {
-        "tag": "v1.63.0",
-        "name": "patch-1.51.1-to-1.63.0.exe",
+        "tag": "v1.63.1",
+        "name": "patch-1.51.1-to-1.63.1.exe",
         "size": 353690640,
-        "sha256": "161920864636635f97b13f6793674fb0366fab34ac4e9f6fcaa02a71f00cda3e"
+        "sha256": "d2e14e173909ed24b0c129fb291a4ce23cad93c07d5b7e0d25c3f32587d372b0"
       },
       "1.52.0": {
-        "tag": "v1.63.0",
-        "name": "patch-1.52.0-to-1.63.0.exe",
-        "size": 353685520,
-        "sha256": "5aab858236dbdca2c7daca0dbad0c39331a8fbbac8541860300337f000b487e5"
+        "tag": "v1.63.1",
+        "name": "patch-1.52.0-to-1.63.1.exe",
+        "size": 353685008,
+        "sha256": "02192d8e023b3411a91903e7bab872b82b323fec9d3f6836cfbed11a83c88f81"
       },
       "1.54.0": {
-        "tag": "v1.63.0",
-        "name": "patch-1.54.0-to-1.63.0.exe",
+        "tag": "v1.63.1",
+        "name": "patch-1.54.0-to-1.63.1.exe",
         "size": 353679888,
-        "sha256": "f2462a0abf6224bf2a64b5fffba696143f5c80d474874ef53eb71803c699e7b5"
+        "sha256": "bf9eea50185cefdc0685e6cf6506e0e5cd2005985160bc3130e724dc47625fe8"
       },
       "1.55.0": {
-        "tag": "v1.63.0",
-        "name": "patch-1.55.0-to-1.63.0.exe",
+        "tag": "v1.63.1",
+        "name": "patch-1.55.0-to-1.63.1.exe",
         "size": 353679888,
-        "sha256": "bd838fe7d50a74d2e90d995652d72f780feb126c1f6b3aa3d588d2580dacb0a2"
+        "sha256": "013322faf13d9bb533cbb087953dfc1ceed88e410c0d4420c3322e33333530b7"
       },
       "1.56.0": {
-        "tag": "v1.63.0",
-        "name": "patch-1.56.0-to-1.63.0.exe",
+        "tag": "v1.63.1",
+        "name": "patch-1.56.0-to-1.63.1.exe",
         "size": 353669136,
-        "sha256": "8c5aa8535b64243594fd34b10e1b275086c9c4e62bfe64ea3247d3cffee5210b"
+        "sha256": "59ae21db3b2c0370ea26acff482af9792de5c1d6e2817313c91b779b6db5d40b"
       },
       "1.60.0": {
-        "tag": "v1.63.0",
-        "name": "patch-1.60.0-to-1.63.0.exe",
+        "tag": "v1.63.1",
+        "name": "patch-1.60.0-to-1.63.1.exe",
         "size": 1241104,
-        "sha256": "7b1112fad310e3c21e6ba2c3f5321c4a7c768f642e7b0d2d4c4dcb4b8f362fb6"
+        "sha256": "b990dfb0f2c24c4034044029f6fda59d8976cf13b0c17f508faa606a98a7195e"
       },
       "1.61.0": {
-        "tag": "v1.63.0",
-        "name": "patch-1.61.0-to-1.63.0.exe",
+        "tag": "v1.63.1",
+        "name": "patch-1.61.0-to-1.63.1.exe",
         "size": 1215504,
-        "sha256": "9bf48c8a672c27a41bc2914cd6de3e10a328119cb4e68c37476c681784aeecab"
+        "sha256": "d256c8fb182a0a962f52641c82ad46ffe3d3d6212bdead20fe0ea208c43416fa"
       },
       "1.62.0": {
-        "tag": "v1.63.0",
-        "name": "patch-1.62.0-to-1.63.0.exe",
+        "tag": "v1.63.1",
+        "name": "patch-1.62.0-to-1.63.1.exe",
         "size": 1197072,
-        "sha256": "0b1917553c56bce6ae4a478e3367a14732cb4bab58a823e74f97fde015297863"
+        "sha256": "4ff05e68c7824d2452017b79f121d8249c688585ad3727614efce1ba9a488f95"
+      },
+      "1.63.0": {
+        "tag": "v1.63.1",
+        "name": "patch-1.63.0-to-1.63.1.exe",
+        "size": 784400,
+        "sha256": "d264c3d99f2e4345218cda14ed0b268b9a70e1c160388ed3f87efa2a08a627df"
       }
     }
   },
