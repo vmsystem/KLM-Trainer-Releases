@@ -1,6 +1,10 @@
-# KLM Trainer 1.63.1
+# KLM Trainer 1.63.2
 
-[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.63.1/KLM_Trainer_v_1_63_1.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.63.1) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
+[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.63.2/KLM_Trainer_v_1_63_2.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.63.2) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
+
+**1.63.2** · Right-click a waveform selection to save just that audio. In Music Cover, SEREN users can right-click a marked pitch jump to apply adaptive correction. The first render is unchanged. Switching songs retains valid voice selections.
+
+뮤직커버와 일반 추론에서 원하는 구간을 드래그하고 우클릭해 저장하세요. 뮤직커버의 지원되는 SEREN 모델은 첫 변환 후 음정 이상 후보를 표시합니다. 표시 또는 원하는 범위를 우클릭해 적응형 보정을 적용할 수 있습니다.
 
 **1.63.1** · Music Cover 믹서와 일반 추론 트랙에서 스페이스바를 누르면 현재 위치에 멈춥니다. 다시 누르면 그 위치부터 이어서 재생합니다. 믹서의 ■ 정지 버튼은 재생 시작점으로 돌아갑니다.
 
@@ -10,11 +14,11 @@
 
 메인 또는 백보컬을 TARGET으로 지정해 편집한 트랙으로 추론할 수 있습니다. [백보컬 분리 모델](https://huggingface.co/becruily/mel-band-roformer-karaoke)은 선택 시 별도 다운로드합니다(약 1.72 GB).
 
-기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.63에서 1.63.1로 업데이트하는 패치는 784,400바이트입니다.
+기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.63.1에서 1.63.2로 업데이트하는 패치는 922,128바이트입니다.
 
 [공식 SEREN 사전학습 모델](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/ptm-seren-v1.6) · [Applio 3.7.2 플러그인](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/plugin-seren-v1.6)
 
-KLM Trainer 1.63.1 includes KLM-AURA Direct and LEXA-FX8E. The internal update version is 1.63.1. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
+KLM Trainer 1.63.2 includes KLM-AURA Direct and LEXA-FX8E. The internal update version is 1.63.2. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
 
 Press Space in the Music Cover mixer or on an inference track to pause and resume at the current position. The square Stop button in the mixer returns to the playback start.
 
