@@ -1,15 +1,17 @@
-# KLM Trainer 1.62
+# KLM Trainer 1.63
 
-[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.62.0/KLM_Trainer_v_1_62_0.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.62.0) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
+[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.63.0/KLM_Trainer_v_1_63_0.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.63.0) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
 
-**Music Cover 1.62**에서는 눈금이 있는 슬라이더로 STEM 정밀도를 네 단계로 조절할 수 있습니다. 믹서 트랙 높이를 줄이고 왼쪽에 트랙 색상 바를 추가했습니다. 긴 트랙명은 한 줄로 표시되며 마우스를 올리면 전체 이름이 보입니다.
+**Music Cover 1.63**에서 화음을 끄거나 자동으로 섞거나 별도 트랙으로 만들 수 있습니다. 확대한 타임라인에서 눈금자를 누른 채 양 끝으로 끌면 앞뒤로 이동합니다.
+
+곡을 바꿔 STEM을 다시 실행할 때 기존 모델 선택을 유지합니다. 피치 튜너에서 큰 폭으로 음정을 바꿀 때 원래 음정이 남는 문제를 수정했습니다. 음정선을 선택하고 선 위를 다시 눌러 편집점을 추가하세요. Bridge를 켜고 이웃한 두 선을 선택하면 끊긴 음정을 잇습니다. 미리듣기와 원곡듣기로 비교한 다음 적용하기를 누르세요. 믹서와 일반 추론 결과에서 표시된 문제 구간만 선택해 보정할 수도 있습니다.
 
 메인 또는 백보컬을 TARGET으로 지정해 편집한 트랙으로 추론할 수 있습니다. [백보컬 분리 모델](https://huggingface.co/becruily/mel-band-roformer-karaoke)은 선택 시 별도 다운로드합니다(약 1.72 GB).
 
-기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.61에서 1.62로 업데이트하는 패치는 약 935 KB입니다.
+기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.62에서 1.63으로 업데이트하는 패치는 약 1.20 MB입니다.
 
 [공식 SEREN 사전학습 모델](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/ptm-seren-v1.6) · [Applio 3.7.2 플러그인](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/plugin-seren-v1.6)
 
-KLM Trainer 1.62 includes KLM-AURA Direct and LEXA-FX8E. The internal update version is 1.62.0. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
+KLM Trainer 1.63 includes KLM-AURA Direct and LEXA-FX8E. The internal update version is 1.63.0. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
 
-Music Cover now features a four-position STEM quality slider and meter, more compact mixer tracks and a color strip for each track. Hover over a shortened track name to see its full title. Existing users can download a version-specific patch from the app. Save your project and close the app before applying the patch.
+Music Cover keeps voice selections when you separate a new song. The pitch tuner now handles octave shifts. You can mix harmonies automatically or place them on a separate track. Drag the zoomed timeline ruler to either edge to scroll. In the pitch tuner, select a pitch line and click it again to add a control point. Use Bridge to connect adjacent lines, compare the preview with the original, then apply your edits. Save your project and close the app before installing a patch.
