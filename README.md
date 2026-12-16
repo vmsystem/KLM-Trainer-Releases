@@ -1,6 +1,14 @@
-# KLM Trainer 1.63.5
+# KLM Trainer 1.63.6
 
-[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.63.5/KLM_Trainer_v_1_63_5.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.63.5) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
+[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.63.6/KLM_Trainer_v_1_63_6.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.63.6) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
+
+**1.63.6** · In Training, choose RVC-V2 → FineTune Source → Custom Model to load a separate generator (G) and discriminator (D). Use a compatible pair of 32 kHz HiFi-GAN training checkpoints. Voice exports and index files cannot initialize training. Existing projects resume from their own checkpoints. For a fresh run, keep both source files outside the destination project. SEREN keeps its own pretrained sources. In Colab, enter paths available to the runtime.
+
+Save Best Weights keeps one separate inference export based on metrics from completed epochs. Check the audio before choosing a take. Fast Training controls GPU caching and increases VRAM use. The optional LEXA-FX8E pronunciation monitor shows Korean or Japanese estimates for the input, the generator input and the converted audio.
+
+**한국어** · 학습실에서 RVC-V2 → FineTune Source → Custom Model을 선택하면 32 kHz HiFi-GAN 학습용 G와 D 파일을 따로 지정할 수 있습니다. 이어서 학습할 때는 프로젝트의 기존 체크포인트가 우선입니다. 처음부터 학습하려면 지정할 두 파일을 학습 폴더 밖에 보관하세요. SEREN의 전용 사전학습 모델은 그대로입니다. Colab에서는 런타임에서 접근할 수 있는 경로를 입력하세요.
+
+최적 가중치 저장 기능은 완료된 에포크의 지표에 따라 추론용 후보 한 개를 유지합니다. 실제 음질은 청음으로 확인하세요. Fast Training은 GPU 캐시와 함께 켜져 VRAM 사용량이 늘어납니다. 일반 추론의 LEXA-FX8E 발음 모니터에서는 입력, 생성기 직전, 변환 결과의 한국어 또는 일본어 발음 추정치를 비교할 수 있습니다.
 
 **1.63.5** · Check pitch, vocal intensity and estimated Korean, Japanese and English sound distributions after extraction and quality review. SEREN is now the default, followed by RVC-V2. KLM-X is unavailable in the public client. Music Cover fits the full song in the mixer after STEM.
 
@@ -18,11 +26,11 @@
 
 메인 또는 백보컬을 TARGET으로 지정해 편집한 트랙으로 추론할 수 있습니다. [백보컬 분리 모델](https://huggingface.co/becruily/mel-band-roformer-karaoke)은 선택 시 별도 다운로드합니다(약 1.72 GB).
 
-기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.63.2에서 1.63.5로 업데이트하는 패치는 30,340,112바이트입니다.
+기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.63.5에서 1.63.6으로 업데이트하는 패치는 1,115,152바이트입니다.
 
 [공식 SEREN 사전학습 모델](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/ptm-seren-v1.6) · [Applio 3.7.2 플러그인](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/plugin-seren-v1.6)
 
-KLM Trainer 1.63.5 includes KLM-AURA Direct and LEXA-FX8E. The internal update version is 1.63.5. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
+KLM Trainer 1.63.6 includes KLM-AURA Direct and LEXA-FX8E. The internal update version is 1.63.6. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
 
 Press Space in the Music Cover mixer or on an inference track to pause and resume at the current position. The square Stop button in the mixer returns to the playback start.
 
