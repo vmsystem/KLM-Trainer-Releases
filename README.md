@@ -1,16 +1,16 @@
-# KLM Trainer 1.65.0
+# KLM Trainer 1.65.1
 
-[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.65.0/KLM_Trainer_v_1_65_0.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.65.0) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
+[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.65.1/KLM_Trainer_v_1_65_1.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.65.1) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
 
-**1.65.0** · [LEXA-FX9E for SEREN](https://huggingface.co/SeoulStreamingStation/LEXA-FX9E) · [GitHub mirror](https://github.com/vmsystem/KLM-Trainer-Releases/releases/download/v1.65.0/LEXA-FX9E.zip)
+**1.65.1** · LEXA-FX9E remains listed while we investigate reports of volume changes. This public build pauses its download, extraction, training and conversion, including use of installed weights. Existing projects keep their original settings and files. Use LEXA-FX8E for new SEREN projects.
 
-Select KO, JA or EN when creating a SEREN project and download all three branches in one optional 589.2 MB package. The public build keeps FX8E as the default. Existing projects use their original embedder. Start a separate project to try FX9E with the matching official 32 or 40 kHz initializer, extract all the features again and rebuild the index if needed. Compatibility was checked with a single training step per rate. The model card includes measured gains and limitations. LEXA-FX9E is owned by Seoul Streaming Station AI Lab · Owner Seung Hyun Han.
+Music Cover now keeps the selected Best checkpoint with the take so a new Best saved during training cannot interrupt an ongoing conversion. The index and the take still have to pass the original file checks.
 
-In Music Cover, select a folder to separate songs in order. Stop the batch or load a finished song from the list under Connect Suno MCP into the mixer.
+**한국어** · 음량 변동을 확인하는 동안 공개 버전에서 LEXA-FX9E의 다운로드와 사용을 일시 중단합니다. 이미 설치했어도 선택 및 실행할 수 없습니다. 기존 프로젝트의 파일과 설정은 보존됩니다. 새 SEREN 프로젝트에서는 LEXA-FX8E를 사용하세요.
 
-**한국어** · SEREN 새 프로젝트에서 한국어, 일본어, 영어 중 주 언어를 선택하면 LEXA-FX9E 세 언어 파일을 한 번에 받을 수 있습니다. 기본값은 FX8E이고, 기존 모델은 학습에 쓴 임베더를 유지합니다. 전환할 때는 별도 프로젝트에서 같은 샘플레이트의 공식 32 또는 40 kHz 사전학습 가중치를 선택하고 전체 특징을 다시 추출하세요. 인덱스를 쓰면 새로 만드세요. 주파수별 한 스텝 학습으로 호환성을 확인했습니다. 장기 학습 결과는 추가 검증이 필요합니다. 임베더 소유권은 Seoul Streaming Station AI Lab에 있고 소유자는 Seung Hyun Han입니다.
+Music Cover에서 변환을 시작할 때 선택한 Best 가중치를 테이크에 보관합니다. 학습 중 새 Best로 교체돼도 진행 중인 변환은 같은 가중치로 끝납니다.
 
-Music Cover에서 음악 폴더를 지정해 여러 곡을 순서대로 분리할 수 있습니다. 중간에 작업을 멈추거나 Connect Suno MCP 아래 목록에서 완료된 곡을 선택해 믹서로 불러오세요.
+LEXA-FX9E · Seoul Streaming Station AI Lab · Owner Seung Hyun Han
 
 **1.63.6** · In Training, choose RVC-V2 → FineTune Source → Custom Model to load a separate generator (G) and discriminator (D). Use a compatible pair of 32 kHz HiFi-GAN training checkpoints. Voice exports and index files cannot initialize training. Existing projects resume from their own checkpoints. For a fresh run, keep both source files outside the destination project. SEREN keeps its own pretrained sources. In Colab, enter paths available to the runtime.
 
@@ -36,11 +36,11 @@ Save Best Weights keeps one separate inference export based on metrics from comp
 
 메인 또는 백보컬을 TARGET으로 지정해 편집한 트랙으로 추론할 수 있습니다. [백보컬 분리 모델](https://huggingface.co/becruily/mel-band-roformer-karaoke)은 선택 시 별도 다운로드합니다(약 1.72 GB).
 
-기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.63.6에서 1.65.0으로 업데이트하는 패치는 1,877,008바이트입니다.
+기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.65.0에서 1.65.1로 업데이트하는 패치는 934,416바이트입니다.
 
 [공식 SEREN 사전학습 모델](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/ptm-seren-v1.6) · [Applio 3.7.2 플러그인](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/plugin-seren-v1.6)
 
-KLM Trainer 1.65.0 includes KLM-AURA Direct and LEXA-FX8E. The internal update version is 1.65.0. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
+KLM Trainer 1.65.1 includes KLM-AURA Direct and LEXA-FX8E. The internal update version is 1.65.1. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
 
 Press Space in the Music Cover mixer or on an inference track to pause and resume at the current position. The square Stop button in the mixer returns to the playback start.
 
