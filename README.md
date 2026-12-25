@@ -1,6 +1,10 @@
-# KLM Trainer 1.65.1
+# KLM Trainer 1.65.3
 
-[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.65.1/KLM_Trainer_v_1_65_1.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.65.1) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
+[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.65.3/KLM_Trainer_v_1_65_3.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.65.3) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
+
+**Windows 1.65.3** adds notifications and optional downloads for [SEREN_32khz_1220 (BETA)](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/tree/main/Pretrained_Models/SEREN_32khz_1220%20%28BETA%29) and [SEREN_40Khz_1220 (BETA)](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/tree/main/Pretrained_Models/SEREN_40Khz_1220%20%28BETA%29). Both pairs come from epoch 7, step 818,636. Your current default stays selected. Open **Pretrained models**, download a matching pair, then select it under **Training → Fine-tune source**. Use LEXA-FX8E and KLM-AURA Direct. New SEREN training supports VELA II. Older models keep their original input layout.
+
+**한국어** · 두 BETA는 허깅페이스에서 원하는 샘플레이트만 선택해 받습니다. 앱의 사전학습 모델 알림에서 다운로드한 뒤 학습실의 사전학습 모델 목록에서 선택하세요. 새 SEREN 프로젝트는 VELA II를 지원합니다. 기존 기본값과 이미 학습한 모델의 입력 방식은 유지됩니다.
 
 **1.65.1** · LEXA-FX9E remains listed while we investigate reports of volume changes. This public build pauses its download, extraction, training and conversion, including use of installed weights. Existing projects keep their original settings and files. Use LEXA-FX8E for new SEREN projects.
 
@@ -36,11 +40,11 @@ Save Best Weights keeps one separate inference export based on metrics from comp
 
 메인 또는 백보컬을 TARGET으로 지정해 편집한 트랙으로 추론할 수 있습니다. [백보컬 분리 모델](https://huggingface.co/becruily/mel-band-roformer-karaoke)은 선택 시 별도 다운로드합니다(약 1.72 GB).
 
-기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.65.0에서 1.65.1로 업데이트하는 패치는 934,416바이트입니다.
+기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.65.1에서 1.65.3으로 업데이트하는 패치는 1,049,616바이트입니다.
 
 [공식 SEREN 사전학습 모델](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/ptm-seren-v1.6) · [Applio 3.7.2 플러그인](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/plugin-seren-v1.6)
 
-KLM Trainer 1.65.1 includes KLM-AURA Direct and LEXA-FX8E. The internal update version is 1.65.1. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
+KLM Trainer 1.65.3 includes KLM-AURA Direct and LEXA-FX8E. The internal update version is 1.65.3. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
 
 Press Space in the Music Cover mixer or on an inference track to pause and resume at the current position. The square Stop button in the mixer returns to the playback start.
 
