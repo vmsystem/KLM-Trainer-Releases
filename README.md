@@ -1,22 +1,30 @@
-# KLM Trainer 1.67
+# KLM Trainer 1.68
 
-[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.67.0/KLM_Trainer_v_1_67.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.67.0) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
+[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.68.0/KLM_Trainer_v_1_68.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.68.0) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
 
-**Windows 1.67** · Each new training run includes one 1.3-second silence example per active speaker per epoch. The selection step after chunk review is optional. The original recordings and reviewed file list stay intact. Existing checkpoints retain the sampling settings saved with them. The KLM-X monitor shows the BigVGAN learning rate in green.
+## Windows 1.68
 
-**한국어** · 새로 학습할 때 매 에포크마다 화자별로 1.3초 무음 샘플을 한 번씩 넣습니다. 청크 검수 아래의 최적 데이터셋 추출을 건너뛰어도 무음은 포함됩니다. 원본 녹음과 검수 목록은 그대로 보존합니다. 기존 학습을 이어갈 때는 체크포인트에 저장된 구성을 유지합니다. KLM-X 모니터의 초록색 선은 BigVGAN 학습률입니다.
+### 한국어
 
-## KLM-X 44.1 kHz · [KLM_X_44khz (E30) (BETA)](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/tree/main/Pretrained_Models/KLM_X_44khz%20%28E30%29%20%28BETA%29)
+- KLM-X의 44.1 kHz 생성기를 LYRA-GAN으로 교체했습니다. 이번 공개판은 엔진과 가속 기능을 포함합니다. 파인튜닝에는 호환되는 LYRA-GAN G·D 한 쌍을 직접 지정하세요. 새 사전학습 가중치는 포함하지 않았습니다.
+- **기존 KLM-X BigVGAN 프로젝트는 1.68에서 이어서 학습하거나 추론할 수 없습니다.** 기존 작업이 필요하면 업데이트 전에 1.67 설치 폴더와 프로젝트를 별도로 백업하세요. E30 공개 배포를 종료합니다.
+- AURA II가 주기성이 부족한 무성 구간에서 잘못 검출된 피치를 걸러냅니다. 새 추출과 추론에 적용되며 저장된 F0는 자동으로 바뀌지 않습니다.
+- CUDA Graphs는 단일 NVIDIA GPU의 BF16 학습에서 선택할 수 있습니다. 지원하는 배치는 SEREN 2·4·8·16, KLM-X 2·4입니다. 일반 SEREN 학습에서는 Fast Training도 함께 켤 수 있습니다. 캐시를 채운 뒤 남은 VRAM과 배치 모양을 확인합니다. 지원 조건을 충족하지 않으면 일반 연산을 사용합니다.
+- 학습과 편집을 저장하고 앱을 종료하세요. 기존 설치에는 앱의 업데이트 기능이나 설치 버전에 맞는 패치 한 개만 사용하세요.
 
-**한국어** · 학습실에서 KLM-X를 선택할 수 있습니다. 앱의 사전학습 모델 메뉴에서 **KLM_X_44khz (E30) (BETA)** 항목을 선택해 내려받으면 학습실의 파인튜닝 소스에 등록됩니다. 30에포크 1,554,990스텝에서 저장한 G와 D의 합계는 862,937,514바이트입니다. G에 BigVGAN v2가 포함됩니다. SEREN과 RVC-V2에는 각 계열의 가중치를 사용하세요.
+### English
 
-**English** · Choose KLM-X in Training. Select **KLM_X_44khz (E30) (BETA)** in Pretrained models to download and register the optional G/D pair for fine-tuning. The pair comes from epoch 30, step 1,554,990. The generator includes BigVGAN v2 and uses VELA II, LEXA-FX8E and KLM-AURA Direct. Use the matching weights for each model family.
+- KLM-X now uses LYRA-GAN at 44.1 kHz. This release includes the engine and acceleration features. Supply a compatible LYRA-GAN generator and discriminator for fine-tuning. New KLM-X training weights are withheld.
+- **KLM-X projects built with BigVGAN cannot resume or run inference in 1.68.** Back up the 1.67 installation and projects before updating if you need them. The E30 public download has been withdrawn.
+- AURA II filters unsupported pitch estimates in unvoiced regions during new extraction and inference. Existing F0 files remain unchanged.
+- CUDA Graphs is optional for single-GPU NVIDIA BF16 runs. Supported batch sizes are 2, 4, 8 and 16 for SEREN and 2 and 4 for KLM-X. On regular SEREN fine-tunes, Fast Training can run alongside CUDA Graphs. Replay depends on matching batches and free VRAM after caching. Unsupported configurations use ordinary execution.
+- Save work and close the app. Use the in-app updater or a single patch matching the installed version.
 
-## Colab 1.67
+## Colab 1.68
 
-**한국어** · 새 런타임에서 첫 번째 코드를 실행하면 새 엔진을 확인하고, Drive에 저장된 기본 모델 묶음은 무결성을 확인한 뒤 재사용합니다. 기존 작업은 먼저 Drive에 백업하세요. KLM-X 사전학습 모델은 최신 노트북의 두 번째 코드에서 **KLM_X_E30_BETA**를 체크하면 받습니다.
+**한국어** · 기존 작업을 Drive에 백업하세요. 새 런타임에서 첫 번째 코드 셀을 실행하면 최신 엔진을 확인하고, Drive에 저장된 기본 모델 묶음은 무결성을 확인한 뒤 다시 사용합니다. 기본 추론, 학습, 모니터링을 지원합니다.
 
-**English** · Back up your work to Drive before starting a fresh runtime. The first code cell checks for engine updates and reuses the verified Drive cache. For KLM-X, select **KLM_X_E30_BETA** in the second code cell of the latest notebook. Colab supports basic inference, training and monitoring.
+**English** · Back up your work to Drive first. In a fresh runtime, the first cell checks for engine updates and reuses the verified model cache on Drive. The notebook supports basic inference, training and monitoring.
 
 ## Previous Windows updates · 이전 업데이트
 
@@ -58,11 +66,11 @@ Save Best Weights keeps one separate inference export based on metrics from comp
 
 메인 또는 백보컬을 TARGET으로 지정해 편집한 트랙으로 추론할 수 있습니다. [백보컬 분리 모델](https://huggingface.co/becruily/mel-band-roformer-karaoke)은 선택 시 별도 다운로드합니다(약 1.72 GB).
 
-기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.65.3에서 1.67로 업데이트하는 패치는 1,506,832바이트입니다.
+기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.67에서 1.68로 업데이트하는 패치는 1,382,416바이트입니다.
 
 [공식 SEREN 사전학습 모델](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/ptm-seren-v1.6) · [Applio 3.7.2 플러그인](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/plugin-seren-v1.6)
 
-KLM Trainer 1.67 includes KLM-AURA Direct and LEXA-FX8E. The internal update version is 1.67.0. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
+KLM Trainer 1.68 includes AURA II and LEXA-FX8E. The internal update version is 1.68.0. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
 
 Press Space in the Music Cover mixer or on an inference track to pause and resume at the current position. The square Stop button in the mixer returns to the playback start.
 
