@@ -1,28 +1,30 @@
-# KLM Trainer 1.68.2
+# KLM Trainer 1.68.5
 
-[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.68.2/KLM_Trainer_v_1_68_2.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.68.2) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
+[Windows 설치 파일](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/releases/v1.68.5/KLM_Trainer_v_1_68_5.exe?download=true) · [패치](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/v1.68.5) · [Colab](https://huggingface.co/SeoulStreamingStation/KLM-X-Trainer/resolve/main/Colab/KLM_Trainer_Colab.ipynb?download=true)
 
-## Windows 1.68.2
+## Windows 1.68.5
 
 ### 한국어
 
-- **AURA II 11B**로 SEREN과 KLM-X의 직접 F0 추출 및 추론을 업데이트했습니다. 음높이와 유성·무성 경계를 함께 판별합니다. 아주 짧거나 약한 끝음에서는 여전히 차이가 날 수 있습니다. 원본 오디오와 기존 추출 파일은 유지됩니다. 기존 프로젝트에 새 F0를 사용하려면 학습을 저장한 뒤 추출을 다시 실행하세요.
+- **AURA II 11B R190**을 SEREN과 KLM-X의 새 피치 추출에 적용했습니다. 짧은 발성과 음의 시작·끝에서 주기성과 배음을 함께 살핍니다.
+- 일반 파일 추론에서는 음량이 달라질 때 주변 음높이와 배음을 대조해 옥타브가 바뀌는 오류를 줄입니다. 이 보정은 학습용 F0에 덧씌우지 않습니다. 기존 추출 파일은 유지하며, 기존 프로젝트에 데이터를 추가하면 해당 프로젝트의 피치 버전을 따릅니다. 배음이 겹치거나 끝음이 매우 약하면 오차가 남을 수 있습니다.
 - **F0 추출의 CUDA Graphs 자동 가속**은 같은 길이와 배치가 반복될 때 동작합니다. AURA II와 RMVPE가 호환되는 NVIDIA GPU에서 일반 연산과 결과를 대조하고, 검증에 성공하면 그래프를 재사용합니다. 조건이 맞지 않으면 일반 추출을 계속합니다. 학습용 CUDA Graphs 스위치와 독립적입니다.
-- KLM-X의 44.1 kHz 생성기를 LYRA-GAN으로 교체했습니다. 이번 공개판은 엔진과 가속 기능을 포함합니다. 파인튜닝에는 호환되는 LYRA-GAN G·D 한 쌍을 직접 지정하세요. 새 사전학습 가중치는 포함하지 않았습니다.
+- KLM-X는 44.1 kHz LYRA-GAN을 사용합니다. 이번 공개판은 엔진과 가속 기능을 포함합니다. 파인튜닝에는 호환되는 LYRA-GAN G·D 한 쌍을 직접 지정하세요. 새 사전학습 가중치는 포함하지 않았습니다.
 - **기존 KLM-X BigVGAN 프로젝트는 1.68부터 이어서 학습하거나 추론할 수 없습니다.** 기존 작업이 필요하면 업데이트 전에 1.67 설치 폴더와 프로젝트를 별도로 백업하세요. E30 공개 배포를 종료합니다.
 - CUDA Graphs는 단일 NVIDIA GPU의 BF16 학습에서 선택할 수 있습니다. 지원하는 배치는 SEREN 2·4·8·16, KLM-X 2·4입니다. 일반 SEREN 학습에서는 Fast Training도 함께 켤 수 있습니다. 캐시를 채운 뒤 남은 VRAM과 배치 모양을 확인합니다. 지원 조건을 충족하지 않으면 일반 연산을 사용합니다.
 - 학습과 편집을 저장하고 앱을 종료하세요. 기존 설치에는 앱의 업데이트 기능이나 설치 버전에 맞는 패치 한 개만 사용하세요.
 
 ### English
 
-- **AURA II 11B** updates direct F0 extraction and inference in SEREN and KLM-X. It estimates pitch and voiced boundaries together. Very weak or brief endings may still vary. Existing audio and cached pitch tracks are preserved. To refresh F0 for a project, save your training progress and rerun extraction.
+- **AURA II 11B R190** tracks pitch in new SEREN and KLM-X extractions. It checks periodicity and harmonics around brief sounds, note attacks and releases.
+- Offline conversion checks nearby pitches and harmonics to reduce octave jumps when the input level changes. This additional check leaves training F0 untouched. Existing features stay in place, and expanding a project retains its original pitch revision. Overlapping voices and weak endings can still be ambiguous.
 - **Automatic CUDA Graphs for F0** works with repeated batch shapes on compatible NVIDIA GPUs. AURA II and RMVPE check graph output against an ordinary pass before reuse. Unsupported configurations continue with ordinary extraction. This runs independently of the training CUDA Graphs switch.
-- KLM-X now uses LYRA-GAN at 44.1 kHz. This release includes the engine and acceleration features. Supply a compatible LYRA-GAN generator and discriminator for fine-tuning. New KLM-X training weights are withheld.
+- KLM-X uses LYRA-GAN at 44.1 kHz. This release includes the engine and acceleration features. Supply a compatible LYRA-GAN generator and discriminator for fine-tuning. New KLM-X training weights are withheld.
 - **KLM-X projects built with BigVGAN cannot resume or run inference in 1.68 or later.** Back up the 1.67 installation and projects before updating if you need them. The E30 public download has been withdrawn.
 - CUDA Graphs is optional for single-GPU NVIDIA BF16 runs. Supported batch sizes are 2, 4, 8 and 16 for SEREN and 2 and 4 for KLM-X. On regular SEREN fine-tunes, Fast Training can run alongside CUDA Graphs. Replay depends on matching batches and free VRAM after caching. Unsupported configurations use ordinary execution.
 - Save work and close the app. Use the in-app updater or a single patch matching the installed version.
 
-## Colab 1.68.2
+## Colab 1.68.5
 
 **한국어** · 기존 작업을 Drive에 백업하세요. 새 런타임에서 첫 번째 코드 셀을 실행하면 최신 엔진을 확인하고, Drive에 저장된 기본 모델 묶음은 무결성을 확인한 뒤 다시 사용합니다. 기본 추론, 학습, 모니터링을 지원합니다.
 
@@ -68,11 +70,11 @@ Save Best Weights keeps one separate inference export based on metrics from comp
 
 메인 또는 백보컬을 TARGET으로 지정해 편집한 트랙으로 추론할 수 있습니다. [백보컬 분리 모델](https://huggingface.co/becruily/mel-band-roformer-karaoke)은 선택 시 별도 다운로드합니다(약 1.72 GB).
 
-기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.68.1에서 1.68.2로 업데이트하는 패치는 76,647,952바이트입니다.
+기존 사용자는 업데이트 아이콘에서 설치 버전에 맞는 패치를 받으세요. 편집 내용을 저장하고 앱을 종료한 뒤 기존 설치 폴더에 적용하세요. 1.68.2에서 1.68.5로 업데이트하는 패치는 3,067,408바이트입니다.
 
 [공식 SEREN 사전학습 모델](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/ptm-seren-v1.6) · [Applio 3.7.2 플러그인](https://github.com/vmsystem/KLM-Trainer-Releases/releases/tag/plugin-seren-v1.6)
 
-KLM Trainer 1.68.2 includes AURA II 11B and LEXA-FX8E. The internal update version is 1.68.2. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
+KLM Trainer 1.68.5 includes AURA II 11B R190 and LEXA-FX8E. The internal update version is 1.68.5. KLM_Vela is integrated for non-commercial use only. See the notices for component-specific terms.
 
 Press Space in the Music Cover mixer or on an inference track to pause and resume at the current position. The square Stop button in the mixer returns to the playback start.
 

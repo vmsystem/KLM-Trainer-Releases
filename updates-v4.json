@@ -1,165 +1,171 @@
 {
   "schema": 4,
   "app": {
-    "version": "1.68.2",
-    "notes": "KLM Trainer 1.68.2 · AURA II 11B for extraction and conversion. F0 CUDA Graphs activate automatically on compatible GPUs. 새 추출과 추론에 11B를 적용합니다. 기존 F0는 다시 추출할 때 갱신됩니다. BigVGAN 프로젝트에는 1.67을 별도 보관하세요.",
+    "version": "1.68.5",
+    "notes": "KLM Trainer 1.68.5 · AURA II 11B R190 for new SEREN and KLM-X extractions. Offline inference checks harmonic continuity as levels change. 새 추출에는 R190을 사용하며 기존 프로젝트의 피치 파일은 유지합니다. BigVGAN 프로젝트에는 1.67을 별도 보관하세요.",
     "asset": {
-      "name": "KLM_Trainer_v_1_68_2.exe",
-      "tag": "v1.68.2",
-      "size": 4253770227,
-      "sha256": "29cf9fecfa6f5aa518faf853a91c237b643e4f09a1af50388c1ff80834408511",
-      "hf_revision": "7167e32d5081df8ec17bc8b06fe7379e8357a0e5"
+      "name": "KLM_Trainer_v_1_68_5.exe",
+      "tag": "v1.68.5",
+      "size": 4256029779,
+      "sha256": "9659efa29d54bd812b03db0a23012f0d3adf3272529edd397b40c33a46aa2366",
+      "hf_revision": "ca1875cada3bbf4b6a5a6a27bf7bbababbac2d33"
     },
     "patches": {
       "1.0.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.0.0-to-1.68.2.exe",
-        "size": 1000730128,
-        "sha256": "ad7fc74bbc427d44eaa6621c4c3d4d4b575f1635ce3eded21852a7c094e94bd1"
+        "tag": "v1.68.5",
+        "name": "patch-1.0.0-to-1.68.5.exe",
+        "size": 1002990608,
+        "sha256": "7c86c0e27e4ee8822779a91ad165ce5490b0e9f6228bb3ad742e97b67c94ba9c"
       },
       "1.2.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.2.0-to-1.68.2.exe",
-        "size": 1000696848,
-        "sha256": "8429f8fbad7480cfa0b8281b3dd3e9cd52c82644be3c505139c8df6ce16679de"
+        "tag": "v1.68.5",
+        "name": "patch-1.2.0-to-1.68.5.exe",
+        "size": 1002956816,
+        "sha256": "b8ddb9421722269d8b95913716b6ed92de8947d0fa0d1f9d6638a485db1476c4"
       },
       "1.2.1": {
-        "tag": "v1.68.2",
-        "name": "patch-1.2.1-to-1.68.2.exe",
-        "size": 1000604176,
-        "sha256": "56ce13df3fdfddcc73c2fe967d617b496c9d4f6b96a56015eaa95587748d1f2d"
+        "tag": "v1.68.5",
+        "name": "patch-1.2.1-to-1.68.5.exe",
+        "size": 1002864144,
+        "sha256": "ee6f2bc7773b2063d776ac134a1f0837833d8f8e4e1c7a20253c7991ce4777c6"
       },
       "1.22.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.22.0-to-1.68.2.exe",
-        "size": 1000604176,
-        "sha256": "89a20af7378c4c68ceb47bd26636287b3c7ddae4ab8af4df5eb2dfe12bd7ac9c"
+        "tag": "v1.68.5",
+        "name": "patch-1.22.0-to-1.68.5.exe",
+        "size": 1002864144,
+        "sha256": "c48651a66ae52015d5f40784e12472faf33374b3d82da441942f5dd2e153812c"
       },
       "1.50.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.50.0-to-1.68.2.exe",
-        "size": 460319248,
-        "sha256": "58f03189dc8f2c56b4891712dade91df5be06537a2ef2a1f94b0eb19a3c8ec38"
+        "tag": "v1.68.5",
+        "name": "patch-1.50.0-to-1.68.5.exe",
+        "size": 462579728,
+        "sha256": "8c8ff1c079f8f9119bd5d11e6916a466df09991d42c19210e34aad47df583b54"
       },
       "1.51.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.51.0-to-1.68.2.exe",
-        "size": 460319248,
-        "sha256": "7ee3fdf603fea51c5fa3161846efff15e02581048e08f0b96b6b32877d94d936"
+        "tag": "v1.68.5",
+        "name": "patch-1.51.0-to-1.68.5.exe",
+        "size": 462579728,
+        "sha256": "acfd4ba10282448e393de1f8b4968e817eef72b2ffadbdce6c5cf75e02f0af60"
       },
       "1.51.1": {
-        "tag": "v1.68.2",
-        "name": "patch-1.51.1-to-1.68.2.exe",
-        "size": 460285456,
-        "sha256": "a86fb756f9d1c8c6b3992ae22e519eae025427b976e4d1d5ee590e73408145aa"
+        "tag": "v1.68.5",
+        "name": "patch-1.51.1-to-1.68.5.exe",
+        "size": 462545424,
+        "sha256": "9c9c2b53a9d88971478419a3fa7222635c42b25ec200357d4de7535b75e13d53"
       },
       "1.52.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.52.0-to-1.68.2.exe",
-        "size": 460279824,
-        "sha256": "570ed52d315b088a23264f3512935106ab0e62e2c6f05cda42739008a6e55059"
+        "tag": "v1.68.5",
+        "name": "patch-1.52.0-to-1.68.5.exe",
+        "size": 462540304,
+        "sha256": "bbed3c9a4cb1ecec28a473cd5181960bfd78e81233f1633788b9bf95795d5b29"
       },
       "1.54.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.54.0-to-1.68.2.exe",
-        "size": 460274192,
-        "sha256": "ba63d70ecc8c35da018f04e68db6d551b0ad6469d6af284dea6daf7e936e5800"
+        "tag": "v1.68.5",
+        "name": "patch-1.54.0-to-1.68.5.exe",
+        "size": 462534672,
+        "sha256": "23f8ec335378851a4bbb3f814a357d4fa0d6bc1bdc4de73eec5b4d9e6dff5b99"
       },
       "1.55.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.55.0-to-1.68.2.exe",
-        "size": 460274192,
-        "sha256": "c7b35a54569786cc3e62eea62b79162602f4d47a6b2cdaa60ca3c57bec609def"
+        "tag": "v1.68.5",
+        "name": "patch-1.55.0-to-1.68.5.exe",
+        "size": 462534672,
+        "sha256": "8f6dd940959fc8fcdcfaa19cf6e0861b7707cbda600c0274198f82ee650f6db3"
       },
       "1.56.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.56.0-to-1.68.2.exe",
-        "size": 460269584,
-        "sha256": "bae432099fac815a7871a1274cd06e14062000cb3ab15ba49e951af179b1e036"
+        "tag": "v1.68.5",
+        "name": "patch-1.56.0-to-1.68.5.exe",
+        "size": 462530064,
+        "sha256": "791902f6d7163529e850b95b8e401b25037f56846728adc66f06299ce1ab0ed8"
       },
       "1.60.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.60.0-to-1.68.2.exe",
-        "size": 108110352,
-        "sha256": "b2ebaa391a80836f5450703b53d3732e502c1c890652d8aa5b04e8ad29040b8f"
+        "tag": "v1.68.5",
+        "name": "patch-1.60.0-to-1.68.5.exe",
+        "size": 110370832,
+        "sha256": "e83267f115ddb375de91b3824d1a636c173d9d567579e40fab4c406b3909d03e"
       },
       "1.61.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.61.0-to-1.68.2.exe",
-        "size": 108088336,
-        "sha256": "9dac7c19a194ef54ac8e0baf2c82cbd0f349ce37cd7e3a51ef79b997e87d3f1a"
+        "tag": "v1.68.5",
+        "name": "patch-1.61.0-to-1.68.5.exe",
+        "size": 110348816,
+        "sha256": "165cf8c2bd1736bb51b3c598e184b36d791ed6945f7cf177262817c54e3c40ff"
       },
       "1.62.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.62.0-to-1.68.2.exe",
-        "size": 108072464,
-        "sha256": "fcdd49a9168f009ac23f67c0e305f71031d316c3841ce3847fbd72f8a2f45b4f"
+        "tag": "v1.68.5",
+        "name": "patch-1.62.0-to-1.68.5.exe",
+        "size": 110332944,
+        "sha256": "b8302ff418e18d43b0ea7cfb6c611e718ce02b3733d66f3ddb30e0960abefa5c"
       },
       "1.63.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.63.0-to-1.68.2.exe",
-        "size": 107938320,
-        "sha256": "a2ec271beeb6f19d26773e72f6f1286769459c0a012fdb3d6ab9050d4c46b073"
+        "tag": "v1.68.5",
+        "name": "patch-1.63.0-to-1.68.5.exe",
+        "size": 110198800,
+        "sha256": "6086672212c2fd0a11c38a3bf7374826c21f5f063bd227eadb2713af113d626f"
       },
       "1.63.1": {
-        "tag": "v1.68.2",
-        "name": "patch-1.63.1-to-1.68.2.exe",
-        "size": 107938320,
-        "sha256": "880d6f00797e7d953baaf2b0b73c1f821ae8c83c4cdf5537ef6e75cab0fda1c4"
+        "tag": "v1.68.5",
+        "name": "patch-1.63.1-to-1.68.5.exe",
+        "size": 110198800,
+        "sha256": "7254765ac1469a1b25d69a8193bcd745454017448351181a51cd8da9b25a4872"
       },
       "1.63.2": {
-        "tag": "v1.68.2",
-        "name": "patch-1.63.2-to-1.68.2.exe",
-        "size": 107865104,
-        "sha256": "f3293da4311fd43abe9c02ba9982ed7f85f94eae33e40c794ddfac4790648fe7"
+        "tag": "v1.68.5",
+        "name": "patch-1.63.2-to-1.68.5.exe",
+        "size": 110125584,
+        "sha256": "3c16f1050fd47c567613efa1fe6c2c5a382ba1972206c845b5f242c65578bde8"
       },
       "1.63.5": {
-        "tag": "v1.68.2",
-        "name": "patch-1.63.5-to-1.68.2.exe",
-        "size": 78442512,
-        "sha256": "d28f0c5e1c8cfa39b2063a4092d4bcd0cf3407a52d79bf6e6633326f2f96800c"
+        "tag": "v1.68.5",
+        "name": "patch-1.63.5-to-1.68.5.exe",
+        "size": 80702480,
+        "sha256": "4415fe9cf2d2c7ff1efaefbd99c828a8e12c88b2789fdd4eff1db27125f6a179"
       },
       "1.63.6": {
-        "tag": "v1.68.2",
-        "name": "patch-1.63.6-to-1.68.2.exe",
-        "size": 78416912,
-        "sha256": "6953587552e56b40bad35968df4d890b66dd0de61c38d9b4823abc96087f09d4"
+        "tag": "v1.68.5",
+        "name": "patch-1.63.6-to-1.68.5.exe",
+        "size": 80677392,
+        "sha256": "0a0a20b9ec1e2001cdc57584e9976ba820b2431cf8ea0fc47bc4a01ee0991e98"
       },
       "1.65.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.65.0-to-1.68.2.exe",
-        "size": 77454864,
-        "sha256": "f3fb8842419a8fc8f71be306fbf62f441f3fd7e62e0045ef4c2860397704acfd"
+        "tag": "v1.68.5",
+        "name": "patch-1.65.0-to-1.68.5.exe",
+        "size": 79715344,
+        "sha256": "3c29111f1705de28753cc8d246cf01b5548e67b6ed350476ba47b3a784cdfb82"
       },
       "1.65.1": {
-        "tag": "v1.68.2",
-        "name": "patch-1.65.1-to-1.68.2.exe",
-        "size": 77437968,
-        "sha256": "5e3727d33b5f4dc98cbb3d492c2e4f83991ea596011397960345fde9180c9be8"
+        "tag": "v1.68.5",
+        "name": "patch-1.65.1-to-1.68.5.exe",
+        "size": 79698448,
+        "sha256": "1644b5c6f0e66ca9f1b9b9cfbc079b4084e89a181e55ec52ab39c5248c876158"
       },
       "1.65.3": {
-        "tag": "v1.68.2",
-        "name": "patch-1.65.3-to-1.68.2.exe",
-        "size": 77428752,
-        "sha256": "a797d9ca6fc8c866c0412fc56f00645941b57d44f2b40fd18234e7eb85a0f88b"
+        "tag": "v1.68.5",
+        "name": "patch-1.65.3-to-1.68.5.exe",
+        "size": 79689232,
+        "sha256": "83ffc790f2adc766e20ce55a0913586ffa4ca8feb411e3e7f9e714f61630f496"
       },
       "1.67.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.67.0-to-1.68.2.exe",
-        "size": 77227536,
-        "sha256": "1cfaf568efdc10fb7f85f1289644d74b6cdeb582d12155bc46ffe7042f0c267e"
+        "tag": "v1.68.5",
+        "name": "patch-1.67.0-to-1.68.5.exe",
+        "size": 79492112,
+        "sha256": "1a51ac679132553a685d5397111c80046d6e009ea40be6ca0c9175c5207a8ff1"
       },
       "1.68.0": {
-        "tag": "v1.68.2",
-        "name": "patch-1.68.0-to-1.68.2.exe",
-        "size": 76647952,
-        "sha256": "71aac01c79b69e0d8d85425b566d1a2666166642a4aad4ae6fa260aecbcbdfd2"
+        "tag": "v1.68.5",
+        "name": "patch-1.68.0-to-1.68.5.exe",
+        "size": 78926352,
+        "sha256": "1bb93a7387905800fc53a6feffcf726a5a83a7129c909062fcc15f8bbc08e79e"
       },
       "1.68.1": {
-        "tag": "v1.68.2",
-        "name": "patch-1.68.1-to-1.68.2.exe",
-        "size": 76647952,
-        "sha256": "7e8e52c9e8e7909874d8cf6627a191ffabacf3d886f547b250c58778f5b612ac"
+        "tag": "v1.68.5",
+        "name": "patch-1.68.1-to-1.68.5.exe",
+        "size": 78926352,
+        "sha256": "206bc0dbe1b3357e1242cfa44856c3eadb87e7b3e3ff2593da789be8f8266fb8"
+      },
+      "1.68.2": {
+        "tag": "v1.68.5",
+        "name": "patch-1.68.2-to-1.68.5.exe",
+        "size": 3067408,
+        "sha256": "6761bd83ba7e35bb698d37e8479788586d81b1042df2bab280152221189a737d"
       }
     }
   },
